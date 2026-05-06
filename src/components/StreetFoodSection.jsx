@@ -4,7 +4,7 @@ import { Flame, Star, ShoppingBag, ArrowRight, Heart, Eye } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { mockMenu } from '../pages/Menu';
 
-const streetFoods = mockMenu.filter(item => item.cat === 'Street Foods').slice(0, 4);
+const streetFoods = mockMenu.filter(item => item.cat === 'Street Foods').slice(0, 3);
 
 const StreetFoodSection = () => {
   return (
@@ -67,7 +67,7 @@ const StreetFoodSection = () => {
         </div>
 
         {/* Street Food Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {streetFoods.map((item, idx) => (
             <motion.div
               key={item.id}

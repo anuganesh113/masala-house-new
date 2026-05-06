@@ -5,10 +5,10 @@ import { Link } from 'react-router-dom';
 import { mockMenu } from '../pages/Menu';
 
 const ExploreMenuSection = () => {
-  const [activeCat, setActiveCat] = useState('All');
+  const [activeCat, setActiveCat] = useState('Street Foods');
   const [dietFilter, setDietFilter] = useState('All');
 
-  const categories = ['All', 'Street Foods', 'Appetizers', 'Entrees', 'Breads', 'Desserts', 'Drinks'];
+  const categories = ['Street Foods', 'Appetizers', 'Entrees', 'Breads', 'Desserts', 'Drinks'];
   const diets = ['All', 'Veg', 'Non-veg', 'Vegan'];
 
   const filteredMenu = mockMenu.filter(item => {

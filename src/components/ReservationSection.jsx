@@ -92,9 +92,12 @@ const ReservationSection = () => {
                     name="date"
                     value={formData.date}
                     onChange={handleChange}
-                    className="w-full bg-transparent border-b-2 border-dark/10 py-5 focus:border-primary transition-all outline-none text-dark font-semibold text-lg"
+                    className="w-full bg-transparent border-b-2 border-dark/10 py-5 focus:border-primary transition-all outline-none text-dark font-semibold text-lg appearance-none [&::-webkit-calendar-picker-indicator]:opacity-0 peer"
                   />
-                  <Calendar className="absolute right-0 top-1/2 -translate-y-1/2 text-dark/20 group-hover:text-primary transition-colors" size={18} />
+                  <Calendar className="absolute right-0 top-1/2 -translate-y-1/2 text-dark/20 group-hover:text-primary transition-colors pointer-events-none" size={18} />
+                  <label className="absolute left-0 -top-2 text-primary text-xs font-medium transition-all pointer-events-none">
+                    Reservation Date
+                  </label>
                 </div>
                 <div className="relative group">
                   <input 
@@ -102,7 +105,8 @@ const ReservationSection = () => {
                     name="time"
                     value={formData.time}
                     onChange={handleChange}
-                    className="w-full bg-transparent border-b-2 border-dark/10 py-5 focus:border-primary transition-all outline-none text-dark font-semibold text-lg"
+                    className="w-full bg-transparent border-b-2 border-dark/10 py-5 focus:border-primary transition-all outline-none text-dark font-semibold text-lg placeholder:text-transparent peer"
+                    placeholder=" "
                   />
                   <Clock className="absolute right-0 top-1/2 -translate-y-1/2 text-dark/20 group-hover:text-primary transition-colors" size={18} />
                   <label className="absolute left-0 top-5 text-subtext/60 font-medium transition-all peer-focus:-top-2 peer-focus:text-primary peer-focus:text-xs peer-[:not(:placeholder-shown)]:-top-2 peer-[:not(:placeholder-shown)]:text-primary peer-[:not(:placeholder-shown)]:text-xs pointer-events-none">

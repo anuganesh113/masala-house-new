@@ -84,7 +84,7 @@ const ExperienceSection = () => {
         whileInView={{ opacity: 1, x: 0, rotate: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 1, ease: "easeOut" }}
-        className="absolute left-[-100px] top-1/2 -translate-y-1/2 w-[300px] md:w-[450px] lg:w-[550px] pointer-events-none z-20"
+        className="absolute left-[-80px] top-1/2 -translate-y-1/2 w-[250px] md:w-[350px] lg:w-[450px] pointer-events-none z-20"
       >
         <img src="/images/about_spices.png" alt="Indian Spices" className="w-full h-auto drop-shadow-2xl" />
       </motion.div>
@@ -95,27 +95,11 @@ const ExperienceSection = () => {
         whileInView={{ opacity: 1, x: 0, rotate: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 1, ease: "easeOut", delay: 0.2 }}
-        className="absolute right-0 bottom-10 w-[200px] md:w-[250px] lg:w-[350px] pointer-events-none z-20"
+        className="absolute right-0 bottom-10 w-[150px] md:w-[200px] lg:w-[280px] pointer-events-none z-20"
       >
         <img src="/images/about_samosas.png" alt="Samosas" className="w-full h-auto drop-shadow-2xl" />
       </motion.div>
 
-      {/* Floating Chili */}
-      <motion.div 
-        animate={{ 
-          y: [0, -15, 0],
-          rotate: [0, 5, 0]
-        }}
-        transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-        className="absolute right-[20%] top-[20%] w-12 md:w-16 pointer-events-none z-20 hidden md:block"
-      >
-        <img src="/images/about_chili.png" alt="Chili" className="w-full h-auto drop-shadow-lg" />
-      </motion.div>
-
-      {/* Small Bowl Bottom Left (Simulated if not separate) */}
-      {/* Since the spices plate image is large and likely contains most elements, I'll rely on it. 
-          But I can add another decorative element if needed. */}
-      
     </section>
   );
 };
