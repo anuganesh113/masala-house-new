@@ -1,16 +1,17 @@
-import { Phone, CheckCircle, MapPin, Truck, Users, Leaf, ChefHat, Utensils, Award } from 'lucide-react';
+import { Phone, MapPin, Truck, Users, Utensils, Sparkles, Link as LinkIcon, Package, Search, ChevronDown } from 'lucide-react';
 import { motion } from 'framer-motion';
 import SEO from '../components/SEO';
 
 const Catering = () => {
   return (
-    <div className="w-full">
+    <div className="w-full bg-white font-sans">
       <SEO 
         title="Premium Catering"
         description="Make your next event unforgettable with Masala House Catering. Custom Indian menus for weddings, corporate events, and parties in the Bay Area."
         url="/catering"
         image="/images/catering.webp"
       />
+
       {/* ZONE 2: CATERING HERO */}
       <section className="relative h-[65vh] min-h-[550px] flex items-center justify-center overflow-hidden bg-dark">
         {/* Animated Background Image */}
@@ -68,202 +69,179 @@ const Catering = () => {
         </div>
       </section>
 
-      {/* ZONE 3: CATERING SERVICES TRIPLE GRID */}
-      <section className="section-padding bg-white relative">
-        <div className="site-container px-4">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-10">
-            
-            {/* Card A: Tray Service */}
-            <motion.div 
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, ease: "easeOut" }}
-              className="relative bg-altBg text-center p-10 lg:p-14 border border-borderCustom hover:border-primary/50 transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl group overflow-hidden"
-            >
-              {/* Premium Watermark Icon */}
-              <div className="absolute -bottom-8 -right-8 text-dark/5 rotate-[-15deg] group-hover:scale-110 transition-transform duration-700">
-                <Truck size={160} strokeWidth={1} />
-              </div>
-              
-              <div className="relative z-10 w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-8 text-primary shadow-sm ring-4 ring-primary/10 group-hover:ring-primary/30 group-hover:scale-110 transition-all duration-500">
-                <Truck size={32} strokeWidth={1.5} />
-              </div>
-              
-              <h3 className="relative z-10 text-2xl lg:text-3xl font-bold text-dark mb-4 flex items-center justify-center gap-2">
-                <CheckCircle size={22} className="text-primary hidden md:block" strokeWidth={2.5} /> Tray Service
-              </h3>
-              
-              {/* Elegant Divider */}
-              <div className="relative z-10 w-12 h-[2px] bg-primary/30 mx-auto mb-5 group-hover:w-20 group-hover:bg-primary transition-all duration-500"></div>
-              
-              <p className="relative z-10 text-subtext font-light text-base lg:text-lg leading-relaxed">
-                Drop-off catering for <br className="hidden lg:block"/> any venue
-              </p>
-            </motion.div>
+      {/* Intro Section */}
+      <section className="py-16 px-4 text-center max-w-4xl mx-auto">
+        <div className="flex items-center justify-center gap-4 mb-4">
+          <div className="h-px bg-primary/30 w-16 md:w-24"></div>
+          <h2 className="text-primary text-lg md:text-xl font-medium italic" style={{ fontFamily: 'Georgia, serif' }}>
+            Why Choose our PITTSBURG Catering Services
+          </h2>
+          <div className="h-px bg-primary/30 w-16 md:w-24"></div>
+        </div>
+        <h3 className="text-2xl md:text-4xl text-primary font-bold italic leading-tight" style={{ fontFamily: 'Georgia, serif' }}>
+          Experience the best of Indian and Nepali catering with Masala House in PITTSBURG, CA
+        </h3>
+      </section>
 
-            {/* Card B: Full Service */}
-            <motion.div 
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.15, ease: "easeOut" }}
-              className="relative bg-altBg text-center p-10 lg:p-14 border border-borderCustom hover:border-primary/50 transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl group overflow-hidden"
-            >
-              {/* Premium Watermark Icon */}
-              <div className="absolute -bottom-8 -right-8 text-dark/5 rotate-[-15deg] group-hover:scale-110 transition-transform duration-700">
-                <Users size={160} strokeWidth={1} />
-              </div>
+      {/* Food Tray Service 1 */}
+      <section className="py-12 px-4 max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+        <div className="w-full md:w-1/2">
+          <h4 className="text-primary text-xl font-medium italic mb-2" style={{ fontFamily: 'Georgia, serif' }}>Food Tray Service</h4>
+          <h2 className="text-3xl md:text-5xl text-primary font-bold italic mb-6 leading-tight" style={{ fontFamily: 'Georgia, serif' }}>
+            For your Customised<br/>Events
+          </h2>
+          <p className="text-gray-700 leading-relaxed mb-8 text-sm md:text-base font-medium">
+            Perfect for DIY events in Pittsburg and the East Bay, you can order freshly prepared food trays, ready to serve at your Pittsburg location. Choose from a variety of authentic Indian and Nepali dishes, with pricing based on tray size. Delivery is available throughout Contra Costa and the surrounding areas, making it easy to enjoy flavorful cuisine at your next gathering.
+          </p>
+          
+          <div className="mb-8 border-t border-gray-200">
+            <h5 className="text-primary font-bold mb-4 mt-4">Included Services</h5>
+            <details className="group border-b border-gray-200 py-3 cursor-pointer">
+              <summary className="flex justify-between items-center font-medium text-gray-700 hover:text-primary transition-colors outline-none marker:content-none">
+                <span className="pr-4">Are there vegetarian or vegan options available?</span>
+                <ChevronDown size={18} className="group-open:rotate-180 transition-transform" />
+              </summary>
+              <p className="py-3 text-sm text-gray-600">Yes, we offer a wide variety of vegetarian and vegan options to suit your dietary needs.</p>
+            </details>
+            <details className="group border-b border-gray-200 py-3 cursor-pointer">
+              <summary className="flex justify-between items-center font-medium text-gray-700 hover:text-primary transition-colors outline-none marker:content-none">
+                <span className="pr-4">Does the restaurant offer a lunch buffet?</span>
+                <ChevronDown size={18} className="group-open:rotate-180 transition-transform" />
+              </summary>
+              <p className="py-3 text-sm text-gray-600">Yes, we offer a lunch buffet during specific hours. Please contact us for more details.</p>
+            </details>
+          </div>
 
-              <div className="relative z-10 w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-8 text-primary shadow-sm ring-4 ring-primary/10 group-hover:ring-primary/30 group-hover:scale-110 transition-all duration-500">
-                <Users size={32} strokeWidth={1.5} />
-              </div>
-              
-              <h3 className="relative z-10 text-2xl lg:text-3xl font-bold text-dark mb-4 flex items-center justify-center gap-2">
-                <CheckCircle size={22} className="text-primary hidden md:block" strokeWidth={2.5} /> Full Service
-              </h3>
+          <div className="flex flex-wrap gap-4 mt-8">
+            <a href="#inquiry" className="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded text-sm font-bold transition-colors">
+              Reserve
+            </a>
+            <a href="/menu" className="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded text-sm font-bold flex items-center gap-2 transition-colors">
+              <Search size={16} />
+              VIEW Details
+            </a>
+          </div>
+        </div>
+        <div className="w-full md:w-1/2">
+          <img 
+            src="/images/catering.webp" 
+            alt="Food Tray Service" 
+            className="w-full h-auto object-cover rounded shadow-lg"
+          />
+        </div>
+      </section>
 
-              {/* Elegant Divider */}
-              <div className="relative z-10 w-12 h-[2px] bg-primary/30 mx-auto mb-5 group-hover:w-20 group-hover:bg-primary transition-all duration-500"></div>
+      {/* Food Tray Service 2 */}
+      <section className="py-12 px-4 max-w-6xl mx-auto flex flex-col-reverse md:flex-row items-center gap-12">
+        <div className="w-full md:w-1/2 bg-[#fcf8f2] p-8 rounded flex justify-center items-center h-full min-h-[300px]">
+          <img 
+            src="/images/promo_chefs.png" 
+            alt="Chef" 
+            className="w-full max-w-[300px] h-auto object-contain drop-shadow-md"
+          />
+        </div>
+        <div className="w-full md:w-1/2">
+          <h4 className="text-primary text-xl font-medium italic mb-2" style={{ fontFamily: 'Georgia, serif' }}>Food Tray</h4>
+          <h2 className="text-3xl md:text-5xl text-primary font-bold italic mb-6 leading-tight" style={{ fontFamily: 'Georgia, serif' }}>
+            For your Customised<br/>Events
+          </h2>
+          <p className="text-gray-700 leading-relaxed mb-8 text-sm md:text-base font-medium">
+            Perfect for DIY events in Pittsburg and the East Bay, you can order freshly prepared food trays, ready to serve at your Pittsburg location. Choose from a variety of authentic Indian and Nepali dishes, with pricing based on tray size. Delivery is available throughout Contra Costa and the surrounding areas, making it easy to enjoy flavorful cuisine at your next gathering.
+          </p>
+          
+          <div className="mb-8 border-t border-gray-200">
+            <h5 className="text-primary font-bold mb-4 mt-4">Included Services</h5>
+            <details className="group border-b border-gray-200 py-3 cursor-pointer">
+              <summary className="flex justify-between items-center font-medium text-gray-700 hover:text-primary transition-colors outline-none marker:content-none">
+                <span className="pr-4">No FAQs available for this event</span>
+                <ChevronDown size={18} className="group-open:rotate-180 transition-transform" />
+              </summary>
+              <p className="py-3 text-sm text-gray-600">Please contact us for more information about included services.</p>
+            </details>
+          </div>
 
-              <p className="relative z-10 text-subtext font-light text-base lg:text-lg leading-relaxed">
-                Staff + setup + <br className="hidden lg:block"/>breakdown included
-              </p>
-            </motion.div>
-
-            {/* Card C: Custom Menus */}
-            <motion.div 
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.3, ease: "easeOut" }}
-              className="relative bg-altBg text-center p-10 lg:p-14 border border-borderCustom hover:border-primary/50 transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl group overflow-hidden"
-            >
-              {/* Premium Watermark Icon */}
-              <div className="absolute -bottom-8 -right-8 text-dark/5 rotate-[-15deg] group-hover:scale-110 transition-transform duration-700">
-                <Leaf size={160} strokeWidth={1} />
-              </div>
-
-              <div className="relative z-10 w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-8 text-primary shadow-sm ring-4 ring-primary/10 group-hover:ring-primary/30 group-hover:scale-110 transition-all duration-500">
-                <Leaf size={32} strokeWidth={1.5} />
-              </div>
-              
-              <h3 className="relative z-10 text-2xl lg:text-3xl font-bold text-dark mb-4 flex items-center justify-center gap-2">
-                <CheckCircle size={22} className="text-primary hidden md:block" strokeWidth={2.5} /> Custom Menus
-              </h3>
-
-              {/* Elegant Divider */}
-              <div className="relative z-10 w-12 h-[2px] bg-primary/30 mx-auto mb-5 group-hover:w-20 group-hover:bg-primary transition-all duration-500"></div>
-
-              <p className="relative z-10 text-subtext font-light text-base lg:text-lg leading-relaxed pt-1">
-                Veg · Vegan · Halal <br className="hidden lg:block"/> All dietary needs
-              </p>
-            </motion.div>
+          <div className="flex flex-wrap gap-4 mt-8">
+            <a href="#inquiry" className="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded text-sm font-bold transition-colors">
+              Reserve
+            </a>
+            <a href="/menu" className="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded text-sm font-bold flex items-center gap-2 transition-colors">
+              <Search size={16} />
+              VIEW Details
+            </a>
           </div>
         </div>
       </section>
 
-      {/* ZONE 4: CATERING EXCELLENCE & FEATURES */}
-      <section className="section-padding bg-altBg/30 relative overflow-hidden">
-        {/* Decorative elements */}
-        <div className="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl"></div>
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-primary/5 rounded-full translate-y-1/2 -translate-x-1/2 blur-3xl"></div>
+      {/* Background Text and Grid Section */}
+      <section className="py-20 relative overflow-hidden bg-white">
+        {/* Large Background Text */}
+        <div className="absolute top-[20%] left-0 w-full overflow-hidden pointer-events-none opacity-[0.03] flex justify-center whitespace-nowrap z-0">
+          <span className="text-[120px] md:text-[200px] font-black tracking-tighter text-black uppercase flex items-center gap-8">
+            DINE-IN <span className="text-primary" style={{ WebkitTextStroke: '2px #ff6b00', color: 'transparent' }}>SPICES</span> DINING
+          </span>
+        </div>
 
-        <div className="site-container px-4 relative z-10">
+        <div className="relative z-10 px-4 max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <motion.span 
-              initial={{ opacity: 0 }}
-              whileInView={{ opacity: 1 }}
-              viewport={{ once: true }}
-              className="text-primary font-bold tracking-[0.3em] uppercase text-sm mb-4 block"
-            >
-              Why Choose Masala House
-            </motion.span>
-            <motion.h2 
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              className="text-4xl md:text-5xl font-black text-dark tracking-tighter"
-            >
-              Catering Excellence <span className="text-primary italic">Perfected</span>
-            </motion.h2>
+            <div className="flex items-center justify-center gap-4 mb-4">
+              <div className="h-px bg-primary/30 w-16 md:w-32"></div>
+              <h2 className="text-primary font-medium italic text-lg md:text-xl" style={{ fontFamily: 'Georgia, serif' }}>
+                Welcome to Masala House Catering!
+              </h2>
+              <div className="h-px bg-primary/30 w-16 md:w-32"></div>
+            </div>
+            <h3 className="text-3xl md:text-5xl text-primary font-bold italic mb-4" style={{ fontFamily: 'Georgia, serif' }}>
+              Why Choose Our Pittsburg Catering Services
+            </h3>
+            <p className="text-gray-800 font-medium">
+              Experience the best of Indian and Nepali catering with Masala House in Pittsburg, CA
+            </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-x-12 md:gap-y-16">
             {[
               {
-                icon: <ChefHat size={32} />,
-                title: "Chef-Curated Menus",
-                desc: "Every dish is prepared using time-honored recipes and premium spices sourced directly from India."
+                icon: <Utensils size={32} strokeWidth={1.5} />,
+                title: "Authentic Cuisine",
+                desc: "Authentic Indian & Nepali Cuisine prepared by experienced chefs from our Pittsburg kitchen."
               },
               {
-                icon: <Award size={32} />,
-                title: "Flawless Execution",
-                desc: "From elegant setup to professional service, our team ensures your event runs smoothly and perfectly."
+                icon: <Sparkles size={32} strokeWidth={1.5} />,
+                title: "Quality Ingredients",
+                desc: "Freshly Made, High-Quality Ingredients for the best flavors in Contra Costa County"
               },
               {
-                icon: <Utensils size={32} />,
-                title: "Versatile Packages",
-                desc: "Tailored solutions for everything from intimate family gatherings to grand destination weddings."
+                icon: <LinkIcon size={32} strokeWidth={1.5} />,
+                title: "Flexible Options",
+                desc: "Flexible Menu Options to suit your event needs in Pittsburg and surrounding areas"
               },
               {
-                icon: <Truck size={32} />,
-                title: "On-Time Delivery",
-                desc: "Reliable, temperature-controlled transport to keep your food fresh, hot, and ready to serve."
+                icon: <Users size={32} strokeWidth={1.5} />,
+                title: "Professional Service",
+                desc: "Full-Service Staff for a Hassle-Free Experience at your Pittsburg location"
+              },
+              {
+                icon: <Package size={32} strokeWidth={1.5} />,
+                title: "Customizable Packages",
+                desc: "Customizable Packages to Fit Your Event Size & Budget in Pittsburg"
+              },
+              {
+                icon: <Truck size={32} strokeWidth={1.5} />,
+                title: "Timely Delivery",
+                desc: "Punctual delivery and setup throughout Contra Costa County for your peace of mind"
               }
             ].map((feature, idx) => (
-              <motion.div
-                key={idx}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: idx * 0.1 }}
-                className="bg-white p-8 rounded-[2rem] border border-borderCustom shadow-xl hover:shadow-primary/5 transition-all group"
-              >
-                <div className="w-16 h-16 bg-altBg rounded-2xl flex items-center justify-center text-primary mb-6 group-hover:scale-110 group-hover:bg-primary group-hover:text-white transition-all duration-500">
+              <div key={idx} className="flex flex-col items-center text-center group">
+                <div className="flex-shrink-0 w-24 h-24 rounded-full border border-gray-200 flex items-center justify-center text-gray-700 bg-white shadow-sm group-hover:border-primary group-hover:text-primary transition-all duration-300 mb-6">
                   {feature.icon}
                 </div>
-                <h3 className="text-xl font-bold text-dark mb-4">{feature.title}</h3>
-                <p className="text-subtext leading-relaxed font-medium">
+                <h4 className="text-primary font-bold mb-3">{feature.title}</h4>
+                <p className="text-gray-600 text-sm leading-relaxed font-medium">
                   {feature.desc}
                 </p>
-              </motion.div>
+              </div>
             ))}
           </div>
-
-          {/* Large Visual Callout */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
-            className="mt-20 bg-dark rounded-[3rem] overflow-hidden relative"
-          >
-            <div className="flex flex-col lg:flex-row items-center">
-              <div className="lg:w-1/2 p-12 lg:p-20">
-                <h3 className="text-3xl md:text-4xl font-bold text-white mb-6">
-                  Ready to make your next <br /> event <span className="text-primary italic">unforgettable?</span>
-                </h3>
-                <p className="text-gray-400 text-lg mb-10 font-light leading-relaxed">
-                  Join hundreds of families and corporations in the Bay Area who trust Masala House for their most important milestones. Our dedicated catering manager is ready to help you plan the perfect menu.
-                </p>
-                <a 
-                  href="#inquiry" 
-                  className="bg-primary text-white px-10 py-5 rounded-full font-bold tracking-widest text-sm hover:bg-primary-dark transition-all inline-block shadow-lg shadow-primary/20"
-                >
-                  START PLANNING NOW
-                </a>
-              </div>
-              <div className="lg:w-1/2 h-[400px] lg:h-[600px] relative">
-                <img 
-                  src="/assets/indian_restaurant_event_setup.png" 
-                  alt="Catering Setup" 
-                  className="w-full h-full object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-r from-dark via-transparent to-transparent hidden lg:block"></div>
-                <div className="absolute inset-0 bg-gradient-to-t from-dark via-transparent to-transparent lg:hidden"></div>
-              </div>
-            </div>
-          </motion.div>
         </div>
       </section>
 
